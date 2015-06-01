@@ -24,7 +24,7 @@ A default configuration is generated for you.
 * Add the server hostname to `S:Server` (for example, `irc.esper.net`)
 * Optionally change the server's port using `I:Port`
 * Optionally change the bridge's nickname (it will default to `thump-server`)
-* Add a channel to the `S:Channels` list (note that Thump can connect to several channels, but you probably only want to connect to one)
+* Add a channel to the `S:Channels` list (note that Thump can connect to several channels, but you probably only want to connect to one. The hash is part of the channel name - `#mychannel` for example)
 
 **TLS is enabled by default**. See the section below if your IRC server doesn't support TLS, or you know you definitely don't want to use it. (A common error message in the log is `Unrecognised SSL message`).
 
