@@ -2,6 +2,5 @@
 
 Welcome to the Thump Wiki!
 
-# Getting Started
-
-See [Getting Started](Getting Started).
+* New to the mod? See [Getting Started](Getting Started).
+* Is someone abusing Thump in your channel? You can choose to ban the bridge. See [Abuse](Abuse).
