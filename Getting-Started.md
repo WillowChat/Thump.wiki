@@ -21,7 +21,7 @@ You probably don't need to touch the general settings - the defaults are fine. I
 
 A default configuration is generated for you.
 * Rename `example` to something simple that identifies the network you're connecting to (the simpler the better - you'll need this ID if you want to configure the server in game)
-* Add the server hostname to `S:Server`
+* Add the server hostname to `S:Server` (for example, `irc.esper.net`)
 * Optionally change the server's port using `I:Port`
 * Optionally change the bridge's nickname (it will default to `thump-server`)
 * Add a channel to the `S:Channels` list (note that Thump can connect to several channels, but you probably only want to connect to one)
