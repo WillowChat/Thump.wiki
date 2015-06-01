@@ -2,7 +2,7 @@
 
 This guide assumes some basic familiarity with IRC.
 
-Usually you'll want to put Thump on a server, so chat is synchronised across IRC and your Minecraft server. Or you can put Thump on a client, so you can talk in a channel during a single player game.
+Usually you'll want to put Thump on a server, so chat is synchronised across IRC and your Minecraft server. Or you can put Thump on a client, so you can talk in a channel during a single player game. If you're putting it on a client, and connecting to a multiplayer server, you should disable all events apart from messages.
 
 Getting started is pretty straight forward - follow this guide from top to bottom and you'll be good to go!
 
