@@ -2,6 +2,8 @@
 
 This guide assumes some basic familiarity with IRC.
 
+Usually you'll want to put Thump on a server, so chat is synchronised across IRC and your Minecraft server. You can put Thump on a client, too, so you can talk in a channel during a single player game.
+
 * Install a copy of Thump from [Curse](http://minecraft.curseforge.com/mc-mods/231124-thump) in your `mods` folder
 * Run Minecraft - Thump will generate default configurations at `config/thump/general.cfg` and `config/thump/servers.cfg`
 
@@ -30,3 +32,8 @@ The rest of the configuration options are fairly self-explanatory if you have so
 TLS is enabled by default. If the IRC server you want to connect to doesn't support it, or you're having problems with Java and TLS, you might want to disable it.
 
 The `tls` block in `servers.cfg` lets you do this. Set `B:UseTLS` to `false`. You usually also want to change the server port up top. Servers commonly use port `6667` for plaintext connections and `6697` for TLS connections.
+
+## Reloading
+Now you've edited your configuration files, you should restart Minecraft so they get loaded.
+
+If you absolutely can't restart, or you're willing to live dangerously, you can do `/thump reload` in game - pay attention to the messages Thump logs and puts in your chat, though.
