@@ -7,7 +7,7 @@ Usually you'll want to put Thump on a server, so chat is synchronised across IRC
 Getting started is pretty straight forward - follow this guide from top to bottom and you'll be good to go!
 
 * Install a copy of Thump from [Curse](http://minecraft.curseforge.com/mc-mods/231124-thump) in your `mods` folder
-* Run Minecraft - Thump will generate default configurations at `config/thump/general.cfg` and `config/thump/servers.cfg`
+* Run Minecraft - Thump will generate default configurations at `config/thump/general.cfg` and `config/thump/services/irc.cfg`
 
 ## General configuration
 
