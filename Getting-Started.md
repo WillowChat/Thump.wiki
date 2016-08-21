@@ -34,7 +34,7 @@ The rest of the configuration options are fairly self-explanatory if you have so
 ### Disabling TLS
 TLS is enabled by default. If the IRC server you want to connect to doesn't support it, or you're having problems with Java and TLS, you might want to disable it.
 
-The `tls` block in `servers.cfg` lets you do this. Set `B:UseTLS` to `false`. You usually also want to change the server port up top. Servers commonly use port `6667` for plaintext connections and `6697` for TLS connections.
+The `tls` block in `irc.cfg` lets you do this. Set `B:UseTLS` to `false`. You usually also want to change the server port up top. Servers commonly use port `6667` for plaintext connections and `6697` for TLS connections.
 
 ## Reloading
 Now you've edited your configuration files, you should restart Minecraft so they get loaded.
